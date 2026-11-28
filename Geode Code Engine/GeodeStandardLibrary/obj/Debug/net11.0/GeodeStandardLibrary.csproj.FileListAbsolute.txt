@@ -1,0 +1,16 @@
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\GeodeStandardLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\GeodeStandardLibrary.AssemblyInfoInputs.cache
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\GeodeStandardLibrary.AssemblyInfo.cs
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\GeodeStandardLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\bin\Debug\net11.0\GeodeStandardLibrary.exe
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\bin\Debug\net11.0\GeodeStandardLibrary.deps.json
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\bin\Debug\net11.0\GeodeStandardLibrary.runtimeconfig.json
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\bin\Debug\net11.0\GeodeStandardLibrary.runtimeconfig.dev.json
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\bin\Debug\net11.0\GeodeStandardLibrary.dll
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\bin\Debug\net11.0\GeodeStandardLibrary.pdb
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\GeodeStandardLibrary.dll
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\refint\GeodeStandardLibrary.dll
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\GeodeStandardLibrary.pdb
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\GeodeStandardLibrary.genruntimeconfig.cache
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\ref\GeodeStandardLibrary.dll
+C:\Users\Nohlan\Desktop\Geode Code Engine\GeodeStandardLibrary\obj\Debug\net11.0\GeodeSta.6BF22146.Up2Date

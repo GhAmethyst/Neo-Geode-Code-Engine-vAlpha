@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" fill="none">
+  <defs>
+	<linearGradient id="gem" x1="72" y1="34" x2="230" y2="245" gradientUnits="userSpaceOnUse">
+	  <stop stop-color="#B9A2FF"/>
+	  <stop offset=".48" stop-color="#8057F4"/>
+	  <stop offset="1" stop-color="#35D6C1"/>
+	</linearGradient>
+	<linearGradient id="edge" x1="46" y1="45" x2="265" y2="258" gradientUnits="userSpaceOnUse">
+	  <stop stop-color="#F1EEFF"/>
+	  <stop offset="1" stop-color="#7160D9"/>
+	</linearGradient>
+	<linearGradient id="word" x1="350" y1="90" x2="760" y2="230" gradientUnits="userSpaceOnUse">
+	  <stop stop-color="#F7F5FF"/>
+	  <stop offset="1" stop-color="#C9C2E8"/>
+	</linearGradient>
+	<filter id="glow" x="8" y="4" width="300" height="300" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+	  <feGaussianBlur stdDeviation="13"/>
+	</filter>
+  </defs>
+
+  <g opacity=".38" filter="url(#glow)">
+	<path d="M156 32 241 83 263 170 205 250 111 255 48 186 61 98Z" fill="#8057F4"/>
+  </g>
+  <path d="M156 31 241 80 265 166 209 245 111 257 48 188 59 98Z" fill="#111523" stroke="url(#edge)" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m59 98 97-67 85 49-57 50-72-9Z" fill="#D9D0FF"/>
+  <path d="m59 98 53 23 25 136-89-69Z" fill="#7C5CE8"/>
+  <path d="m156 31 28 79-47 11-78-23Z" fill="#A68FFF"/>
+  <path d="m156 31 85 49-57 50-47-10Z" fill="#9073F5"/>
+  <path d="m184 130 57-50 24 86-56 79-71-17Z" fill="#6749D7"/>
+  <path d="m137 121 47 9 47 115-96-1-23-133Z" fill="url(#gem)"/>
+  <path d="m137 121 47 9 47 115-96-1-23-133Z" stroke="#E3DEFF" stroke-opacity=".64" stroke-width="3" stroke-linejoin="round"/>
+  <path d="m137 121 47 9 57-50M184 130l-49 114m49-114 47 115m-47-115 81 36" stroke="#F4F0FF" stroke-opacity=".56" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="m273 59 6 17 17 6-17 6-6 17-6-17-17-6 17-6Z" fill="#6CE8D2"/>
+  <circle cx="48" cy="69" r="4" fill="#B9A2FF"/>
+  <circle cx="270" cy="224" r="3" fill="#6CE8D2"/>
+
+  <text x="338" y="166" fill="url(#word)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="92" font-weight="750" letter-spacing="13">GEODE</text>
+  <path d="M346 195h376" stroke="#6755B8" stroke-width="2"/>
+  <text x="348" y="239" fill="#A7A2BB" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="8">CODE ENGINE</text>
+  <circle cx="741" cy="229" r="3" fill="#38D6C2"/>
+  <circle cx="756" cy="229" r="3" fill="#8061EA"/>
+  <circle cx="771" cy="229" r="3" fill="#B9A2FF"/>
+</svg>

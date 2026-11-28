@@ -1,0 +1,24 @@
+{
+  "runtimeOptions": {
+    "tfm": "net11.0",
+    "frameworks": [
+      {
+        "name": "Microsoft.NETCore.App",
+        "version": "11.0.0"
+      },
+      {
+        "name": "Microsoft.WindowsDesktop.App",
+        "version": "11.0.0"
+      }
+    ],
+    "additionalProbingPaths": [
+      "C:\\Users\\nohlan\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\nohlan\\.nuget\\packages"
+    ],
+    "configProperties": {
+      "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false,
+      "CSWINRT_USE_WINDOWS_UI_XAML_PROJECTIONS": false,
+      "Microsoft.NETCore.DotNetHostPolicy.SetAppPaths": true
+    }
+  }
+}

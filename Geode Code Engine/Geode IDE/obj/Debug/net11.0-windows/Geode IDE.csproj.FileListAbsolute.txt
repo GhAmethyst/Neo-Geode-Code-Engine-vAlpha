@@ -1,0 +1,27 @@
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\Geode IDE.exe
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\Geode IDE.deps.json
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\Geode IDE.runtimeconfig.json
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\Geode IDE.runtimeconfig.dev.json
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\Geode IDE.dll
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\Geode IDE.pdb
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode_IDE.Form1.resources
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.csproj.GenerateResource.cache
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.AssemblyInfoInputs.cache
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.AssemblyInfo.cs
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.csproj.CoreCompileInputs.cache
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.dll
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\refint\Geode IDE.dll
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.pdb
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.genruntimeconfig.cache
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\ref\Geode IDE.dll
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.csproj.Up2Date
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.sourcelink.json
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\GeodeStandardLibrary.deps.json
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\GeodeStandardLibrary.runtimeconfig.json
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\GeodeStandardLibrary.runtimeconfig.dev.json
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\GeodeStandardLibrary.exe
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\GeodeStandardLibrary.dll
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\GeodeStandardLibrary.pdb
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\obj\Debug\net11.0-windows\Geode IDE.csproj.AssemblyReference.cache
+C:\Users\nohlan\Desktop\Geode Code Engine\Geode IDE\bin\Debug\net11.0-windows\GeodeLogo.ico
